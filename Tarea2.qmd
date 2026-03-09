@@ -118,13 +118,13 @@ La metodología aplicada en esta práctica consistió en los siguientes pasos:
 
 ## Mapa generado en QGIS
 
-![](conexion_navegacion_qgis.png)
+![](Sitios_criticos_MEM_qgis.png)
 
 El mapa generado en QGIS integra diferentes fuentes de información geográfica, incluyendo servicios web y datos locales. La simbología aplicada permite identificar claramente los diferentes elementos del territorio.
 
 ## Mapa generado en ArcGIS Pro
 
-![](conexion_navegacion_arcgis.png)
+![](Sitios_criticos_MEM_arcgis.png)
 
 Este mapa muestra la integración de servicios remotos dentro del entorno de ArcGIS Pro, destacando la visualización de capas raster y vectoriales.
 
